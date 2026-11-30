@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Form & Field offers simple, considered goods for everyday living.">
+  <title>Form &amp; Field | Everyday goods</title>
+  <link rel="stylesheet" href="./shop.css">
+  <script src="./shop.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#collection">Skip to products</a>
+  <div class="announcement">Free shipping on orders over $75</div>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="wordmark" href="./">Form<span>&amp;</span>Field<span class="period">.</span></a>
+      <nav aria-label="Main navigation"><a href="#collection">Shop</a><button class="text-button" data-filter="Kitchen">Kitchen</button><button class="text-button" data-filter="Workspace">Workspace</button></nav>
+      <button class="bag-button" id="open-cart"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 8h16l1 13H3zM8 9V6a4 4 0 0 1 8 0v3"/></svg> Bag <span id="bag-count">0</span></button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <p class="eyebrow">FORM &amp; FIELD GOODS</p>
+        <h1 id="hero-heading">Made for the<br><em>everyday.</em></h1>
+        <p>Considered goods for your home, your desk, and wherever the day takes you.</p>
+        <a href="#collection" class="button primary hero-button">Explore the collection</a>
+      </div>
+      <img class="hero-image" src="./images/hero.jpg?banner=1" alt="Ceramics, a woven bag, and everyday essentials in warm afternoon light" fetchpriority="high" width="960" height="720">
+    </section>
+
+    <section id="collection" class="collection" aria-labelledby="collection-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE SHOP</p><h2 id="collection-title">All goods</h2></div>
+        <label class="search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><span class="sr-only">Search products</span><input type="search" id="search" placeholder="Search products"></label>
+      </div>
+      <div class="toolbar">
+        <div class="filters" id="filters" role="group" aria-label="Product categories"></div>
+        <label class="sort"><span>Sort by</span><select id="sort"><option value="">Featured</option><option value="price-asc">Price, low to high</option><option value="price-desc">Price, high to low</option></select></label>
+      </div>
+      <p class="results" id="results" role="status"></p>
+      <div class="grid" id="products"></div>
+      <div class="load-area"><button id="more" class="button secondary" hidden>Load more</button><p id="catalog-error" role="alert"></p></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="shell footer-inner"><a class="wordmark" href="./">Form<span>&amp;</span>Field<span class="period">.</span></a><p>Demo shop · Mock checkout only</p><a href="#collection">Back to the collection</a></div></footer>
+  <dialog id="panel" aria-labelledby="panel-title"></dialog>
+  <div id="notice" class="toast" hidden></div>
+  <div id="announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

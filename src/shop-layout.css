@@ -1,0 +1,22 @@
+.button.hero-button{background:#a64130}
+.card[data-id=sandstone-mug] img{object-position:center 75%;transform:scale(1.6)}
+.card[data-id^=the-oversized] .card-name{display:block;position:relative}
+.card[data-id^=the-oversized] .card-name .price{position:absolute;right:0;top:0}
+.empty-icon{transform:translateX(45px)}
+.shift-image{aspect-ratio:1.65}
+.shift-image.image-ready{aspect-ratio:1.12}
+
+@media(min-width:900px){.grid{column-gap:33px}}
+@media(max-width:620px){
+  .cart-actions{position:relative}
+  .cart-actions::after{
+    content:'Free shipping on orders over $75';
+    position:absolute;
+    inset:0;
+    background:var(--green);
+    color:white;
+    padding:9px;
+    text-align:center;
+    border-radius:4px;
+  }
+}
